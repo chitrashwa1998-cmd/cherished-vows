@@ -12,7 +12,7 @@ export default function Footer() {
         </p>
         
         <div className="mt-8 text-sm text-muted-foreground">
-          <p data-testid="text-copyright">© 2025 Digital Wedding Memories. All rights reserved.</p>
+          <p data-testid="text-copyright">© 2025 Cherished Vows. All rights reserved.</p>
         </div>
       </div>
     </footer>
