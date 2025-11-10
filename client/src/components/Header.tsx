@@ -45,7 +45,7 @@ export default function Header() {
             }`}
             data-testid="button-logo"
           >
-            Digital Memories
+            Cherished Vows
           </button>
           
           <nav className="hidden md:flex items-center gap-1">
