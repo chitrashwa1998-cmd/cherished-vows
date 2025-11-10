@@ -40,7 +40,9 @@ export default function Header() {
         <div className="flex items-center justify-between">
           <button
             onClick={() => scrollToSection('section-hero')}
-            className="font-serif text-2xl font-light text-foreground hover-elevate px-4 py-2 rounded-md"
+            className={`font-serif text-2xl font-light hover-elevate px-4 py-2 rounded-md transition-colors ${
+              scrolled ? 'text-foreground' : 'text-white'
+            }`}
             data-testid="button-logo"
           >
             Digital Memories
@@ -51,7 +53,11 @@ export default function Header() {
               <button
                 key={index}
                 onClick={() => scrollToSection(item.section)}
-                className="px-4 py-2 text-sm text-foreground/80 hover:text-foreground hover-elevate rounded-md transition-colors"
+                className={`px-4 py-2 text-sm hover-elevate rounded-md transition-colors ${
+                  scrolled 
+                    ? 'text-foreground/80 hover:text-foreground' 
+                    : 'text-white/90 hover:text-white'
+                }`}
                 data-testid={`nav-${item.label.toLowerCase().replace(/\s+/g, '-')}`}
               >
                 {item.label}
@@ -60,7 +66,9 @@ export default function Header() {
           </nav>
 
           <button
-            className="md:hidden px-4 py-2 text-foreground hover-elevate rounded-md"
+            className={`md:hidden px-4 py-2 hover-elevate rounded-md transition-colors ${
+              scrolled ? 'text-foreground' : 'text-white'
+            }`}
             data-testid="button-menu"
           >
             Menu
