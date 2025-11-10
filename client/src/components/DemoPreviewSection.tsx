@@ -1,4 +1,3 @@
-import { Button } from "@/components/ui/button";
 import mockupImage1 from "@assets/generated_images/Wedding_memory_website_mockup_1a4cf9eb.png";
 import mockupImage2 from "@assets/generated_images/Digital_storybook_interface_preview_473605ad.png";
 
@@ -17,9 +16,9 @@ export default function DemoPreviewSection() {
           Beautiful, cinematic, timeless.
         </p>
         
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           <div 
-            className="rounded-md overflow-hidden shadow-lg hover-elevate"
+            className="rounded-md overflow-hidden shadow-lg hover-elevate transition-transform duration-300 hover:scale-105"
             data-testid="mockup-desktop"
           >
             <img 
@@ -30,7 +29,7 @@ export default function DemoPreviewSection() {
           </div>
           
           <div 
-            className="rounded-md overflow-hidden shadow-lg hover-elevate"
+            className="rounded-md overflow-hidden shadow-lg hover-elevate transition-transform duration-300 hover:scale-105"
             data-testid="mockup-mobile"
           >
             <img 
@@ -39,15 +38,6 @@ export default function DemoPreviewSection() {
               className="w-full h-auto"
             />
           </div>
-        </div>
-        
-        <div className="text-center">
-          <Button 
-            size="lg"
-            data-testid="button-view-demo-preview"
-          >
-            View Demo Website
-          </Button>
         </div>
       </div>
     </section>

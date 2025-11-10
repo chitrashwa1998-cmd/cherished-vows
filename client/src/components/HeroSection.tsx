@@ -1,4 +1,3 @@
-import { Button } from "@/components/ui/button";
 import heroImage from "@assets/generated_images/Romantic_golden_hour_couple_embrace_fe183aad.png";
 
 export default function HeroSection() {
@@ -20,29 +19,11 @@ export default function HeroSection() {
         </h1>
         
         <p 
-          className="text-xl md:text-2xl text-white/90 mb-12 max-w-3xl mx-auto font-light"
+          className="text-xl md:text-2xl text-white/90 max-w-3xl mx-auto font-light"
           data-testid="text-hero-subheadline"
         >
           A cinematic digital memory website that preserves your story — not just your pictures.
         </p>
-        
-        <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-          <Button 
-            size="lg"
-            variant="outline"
-            className="bg-white/10 backdrop-blur-md border-white/30 text-white hover:bg-white/20 min-w-[200px]"
-            data-testid="button-view-demo"
-          >
-            View Demo
-          </Button>
-          <Button 
-            size="lg"
-            className="min-w-[200px]"
-            data-testid="button-book"
-          >
-            Book Your Digital Memory Website
-          </Button>
-        </div>
       </div>
     </section>
   );
