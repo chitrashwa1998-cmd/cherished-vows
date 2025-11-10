@@ -17,14 +17,14 @@ export default function ProductIntroSection() {
         </p>
         
         <div className="space-y-6 max-w-2xl mx-auto">
-          <p className="text-2xl md:text-3xl font-serif text-muted-foreground line-through animate-fade-in animate-delay-100" data-testid="text-not-invitation">
+          <p className="text-2xl md:text-3xl font-serif text-muted-foreground line-through animate-slide-in-left animate-delay-200" data-testid="text-not-invitation">
             Not an invitation.
           </p>
-          <p className="text-2xl md:text-3xl font-serif text-muted-foreground line-through animate-fade-in animate-delay-300" data-testid="text-not-drive">
+          <p className="text-2xl md:text-3xl font-serif text-muted-foreground line-through animate-slide-in-right animate-delay-400" data-testid="text-not-drive">
             Not a Google Drive link.
           </p>
           <p 
-            className="text-4xl md:text-5xl font-serif font-light text-foreground animate-scale-in animate-delay-500"
+            className="text-4xl md:text-5xl font-serif font-light text-foreground animate-scale-in animate-delay-600 animate-glow"
             data-testid="text-is-story"
           >
             A story.
