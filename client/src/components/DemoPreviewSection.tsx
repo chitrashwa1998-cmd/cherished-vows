@@ -18,24 +18,24 @@ export default function DemoPreviewSection() {
         
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           <div 
-            className="rounded-md overflow-hidden shadow-lg hover-elevate transition-transform duration-300 hover:scale-105"
+            className="rounded-md overflow-hidden shadow-lg hover-elevate transition-all duration-500 hover:scale-105 hover:shadow-2xl animate-fade-in opacity-0"
             data-testid="mockup-desktop"
           >
             <img 
               src={mockupImage1} 
               alt="Digital memory website mockup" 
-              className="w-full h-auto"
+              className="w-full h-auto transition-transform duration-700 hover:scale-110"
             />
           </div>
           
           <div 
-            className="rounded-md overflow-hidden shadow-lg hover-elevate transition-transform duration-300 hover:scale-105"
+            className="rounded-md overflow-hidden shadow-lg hover-elevate transition-all duration-500 hover:scale-105 hover:shadow-2xl animate-fade-in animate-delay-200 opacity-0"
             data-testid="mockup-mobile"
           >
             <img 
               src={mockupImage2} 
               alt="Digital storybook interface" 
-              className="w-full h-auto"
+              className="w-full h-auto transition-transform duration-700 hover:scale-110"
             />
           </div>
         </div>

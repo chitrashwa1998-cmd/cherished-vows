@@ -49,11 +49,12 @@ export default function FeaturesSection() {
           {features.map((feature, index) => (
             <Card 
               key={index}
-              className="p-8 hover-elevate"
+              className="p-8 hover-elevate transition-all duration-300 hover:shadow-lg hover:-translate-y-1 animate-fade-in opacity-0"
+              style={{ animationDelay: `${index * 0.1}s` }}
               data-testid={`card-feature-${index}`}
             >
-              <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-6">
-                <feature.icon className="w-6 h-6 text-primary" />
+              <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-6 transition-all duration-300 group-hover:scale-110">
+                <feature.icon className="w-6 h-6 text-primary transition-transform duration-300" />
               </div>
               
               <h3 

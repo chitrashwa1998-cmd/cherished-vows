@@ -47,7 +47,7 @@ export default function Header() {
           >
             Cherished Vows
           </button>
-          
+
           <nav className="hidden md:flex items-center gap-1">
             {navItems.map((item, index) => (
               <button
