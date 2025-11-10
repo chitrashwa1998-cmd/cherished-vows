@@ -18,7 +18,7 @@ export default function DemoPreviewSection() {
         
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           <div 
-            className="rounded-md overflow-hidden shadow-lg hover-elevate transition-all duration-500 hover:scale-105 hover:shadow-2xl animate-fade-in opacity-0"
+            className="rounded-md overflow-hidden shadow-lg hover-elevate transition-all duration-500 hover:scale-105 hover:shadow-2xl animate-fade-in"
             data-testid="mockup-desktop"
           >
             <img 
@@ -29,7 +29,7 @@ export default function DemoPreviewSection() {
           </div>
           
           <div 
-            className="rounded-md overflow-hidden shadow-lg hover-elevate transition-all duration-500 hover:scale-105 hover:shadow-2xl animate-fade-in animate-delay-200 opacity-0"
+            className="rounded-md overflow-hidden shadow-lg hover-elevate transition-all duration-500 hover:scale-105 hover:shadow-2xl animate-fade-in animate-delay-200"
             data-testid="mockup-mobile"
           >
             <img 

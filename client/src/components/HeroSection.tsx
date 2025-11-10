@@ -12,14 +12,14 @@ export default function HeroSection() {
       
       <div className="relative z-10 max-w-5xl mx-auto px-6 py-20 text-center">
         <h1 
-          className="font-serif font-light text-5xl md:text-7xl text-white mb-6 leading-tight animate-fade-in-up opacity-0"
+          className="font-serif font-light text-5xl md:text-7xl text-white mb-6 leading-tight animate-fade-in-up"
           data-testid="text-hero-headline"
         >
           Your Love Story Deserves More Than a Folder of Photos.
         </h1>
         
         <p 
-          className="text-xl md:text-2xl text-white/90 max-w-3xl mx-auto font-light animate-fade-in-up animate-delay-200 opacity-0"
+          className="text-xl md:text-2xl text-white/90 max-w-3xl mx-auto font-light animate-fade-in-up animate-delay-200"
           data-testid="text-hero-subheadline"
         >
           A cinematic digital memory website that preserves your story — not just your pictures.

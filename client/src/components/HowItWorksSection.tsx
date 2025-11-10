@@ -39,7 +39,7 @@ export default function HowItWorksSection() {
         
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-6">
           {steps.map((step, index) => (
-            <div key={index} className="relative animate-fade-in-up opacity-0" style={{ animationDelay: `${index * 0.2}s` }} data-testid={`step-${index}`}>
+            <div key={index} className="relative animate-fade-in-up" style={{ animationDelay: `${index * 0.2}s` }} data-testid={`step-${index}`}>
               <Card className="p-8 text-center h-full transition-all duration-300 hover:shadow-xl hover:-translate-y-2">
                 <div className="w-16 h-16 rounded-full bg-primary text-primary-foreground flex items-center justify-center text-2xl font-serif mb-6 mx-auto transition-transform duration-300 hover:scale-110">
                   {step.number}

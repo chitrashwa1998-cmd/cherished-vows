@@ -49,7 +49,7 @@ export default function FeaturesSection() {
           {features.map((feature, index) => (
             <Card 
               key={index}
-              className="p-8 hover-elevate transition-all duration-300 hover:shadow-lg hover:-translate-y-1 animate-fade-in opacity-0"
+              className="p-8 hover-elevate transition-all duration-300 hover:shadow-lg hover:-translate-y-1 animate-fade-in"
               style={{ animationDelay: `${index * 0.1}s` }}
               data-testid={`card-feature-${index}`}
             >
