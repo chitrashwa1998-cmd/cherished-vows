@@ -6,6 +6,7 @@ import FeaturesSection from "@/components/FeaturesSection";
 import DemoPreviewSection from "@/components/DemoPreviewSection";
 import EmotionalStorySection from "@/components/EmotionalStorySection";
 import HowItWorksSection from "@/components/HowItWorksSection";
+import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Footer";
 
 export default function Home() {
@@ -19,6 +20,7 @@ export default function Home() {
       <DemoPreviewSection />
       <EmotionalStorySection />
       <HowItWorksSection />
+      <ContactSection />
       <Footer />
     </div>
   );
